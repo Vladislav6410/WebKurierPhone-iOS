@@ -66,6 +66,9 @@ struct PilotIncubatorView: View {
                 Toggle("Статус «Готов к выдаче» подтверждён владельцем", isOn: $alternateConfirmed)
                     .onChange(of: alternateConfirmed) { _ in ranExample = false }
                 Button("Прогнать три учебные заявки") { ranExample = true }
+                if let url = URL(string: "https://vladislav6410.github.io/WebKurierSite/student-agent-demo.html") {
+                    Link("Открыть демо на сайте", destination: url)
+                }
                 if ranExample {
                     ForEach(exampleResults, id: \.self) { result in
                         Text(result)
