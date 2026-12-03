@@ -110,6 +110,12 @@ private struct PilotCourseView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 20) {
+                    NavigationLink {
+                        PilotIncubatorView()
+                    } label: {
+                        Label("Инкубатор", systemImage: "lightbulb")
+                    }
+
                     Text(strings("pilot.weekOne")).font(.title2.bold())
                     Label(strings("pilot.drive.testMode"), systemImage: "testtube.2")
                         .font(.footnote)
